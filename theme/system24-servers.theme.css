@@ -1,6 +1,6 @@
 /**
  * @name system24 servers (catppuccin mocha)
- * @description A TUI-style Discord theme based on System24 and Catppuccin Mocha, with the server-list panel labelled "servers".
+ * @description A polished TUI-style Discord theme based on System24 and Catppuccin Mocha, with rounded panels, soft blur, and the server-list panel labelled "servers".
  * @author nihitdev
  * @version 1.0.0
  * @source https://github.com/nihitdev/theme-fetch
@@ -73,6 +73,10 @@ body {
     --panel-labels: on;
     --label-color: var(--text-muted);
     --label-font-weight: 500;
+
+    /* polish */
+    --custom-chatbar: separated;
+    --chatbar-height: 56px;
 }
 
 :root {
@@ -95,6 +99,7 @@ body {
     --active: hsla(235, 15%, 53%, 0.2);
     --active-2: hsla(235, 15%, 53%, 0.3);
     --message-hover: hsla(235, 0%, 0%, 0.1);
+    --bg-overlay: hsla(240, 21%, 15%, 0.72);
 
     /* accent colors */
     --accent-1: var(--purple-1);
@@ -120,6 +125,8 @@ body {
     --border: var(--active);
     --border-hover: #cba6f7;
     --button-border: hsl(235, 0%, 100%, 0.1);
+    --selection-bg: color-mix(in hsl, var(--purple-2), transparent 68%);
+    --selection-text: var(--text-1);
 
     /* base colors */
     --red-1: hsl(343deg, 81%, 80%);
@@ -153,6 +160,20 @@ body {
     --purple-5: hsl(267deg, 84%, 71%);
 }
 
+::selection {
+    color: var(--selection-text);
+    background: var(--selection-bg);
+}
+
+#app-mount {
+    --background-base-lower: var(--bg-4);
+    --background-base-low: var(--bg-3);
+    --background-surface-high: var(--bg-2);
+    --background-surface-higher: var(--bg-1);
+    --brand-360: var(--purple-2);
+    --brand-500: var(--purple-3);
+}
+
 /* Rounder corners */
 .guilds__5e434,
 .panels__5e434,
@@ -172,4 +193,32 @@ body {
 .callContainer_cb9592,
 [class*="searchResultsWrap"] {
     border-radius: 18px !important;
+}
+
+.guilds__5e434,
+.panels__5e434,
+.sidebarList__5e434,
+.chat_f75fb0,
+.messagesWrapper__36d07,
+.channelTextArea_f75fb0,
+.content_f75fb0 > .membersWrap_c8ffbb,
+.container_c8ffbb,
+.peopleColumn__133bf,
+.nowPlayingColumn__133bf,
+.callContainer_cb9592 {
+    box-shadow: 0 0 0 1px color-mix(in hsl, var(--purple-2), transparent 86%);
+}
+
+.guilds__5e434:hover,
+.panels__5e434:hover,
+.sidebarList__5e434:hover,
+.chat_f75fb0:hover,
+.messagesWrapper__36d07:hover,
+.channelTextArea_f75fb0:hover,
+.content_f75fb0 > .membersWrap_c8ffbb:hover,
+.container_c8ffbb:hover,
+.peopleColumn__133bf:hover,
+.nowPlayingColumn__133bf:hover,
+.callContainer_cb9592:hover {
+    box-shadow: 0 0 0 1px var(--border-hover);
 }

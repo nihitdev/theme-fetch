@@ -2,6 +2,20 @@
 
 An unofficial custom fork of refact0r/System24 for Discord. This fork keeps the original System24 structure and behavior where present, changes the server-list panel label from `nav` to `servers`, and includes a ready-to-use Catppuccin Mocha theme file.
 
+## Description
+
+Short description:
+
+```text
+A polished Catppuccin Mocha fork of System24 for Discord, with TUI-style panels and the server list labelled "servers".
+```
+
+Long description:
+
+```text
+system24 servers is an unofficial fork of refact0r/System24 using Catppuccin Mocha colors, DM Mono typography, rounded blurred panels, and a server-list panel label changed from "nav" to "servers". Built for Vencord and BetterDiscord.
+```
+
 ## Screenshots
 
 Screenshots coming soon.
