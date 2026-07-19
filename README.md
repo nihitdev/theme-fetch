@@ -3,8 +3,6 @@
 # Shellcord
 
 **A terminal-inspired Discord theme built for developers.**
-
-[![Release](https://img.shields.io/github/v/release/nihitdev/shellcord?style=flat-square&color=cba6f7&label=release)](https://github.com/nihitdev/shellcord/releases)
 [![License](https://img.shields.io/github/license/nihitdev/shellcord?style=flat-square&color=a6e3a1)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/nihitdev/shellcord?style=flat-square&color=f9e2af)](https://github.com/nihitdev/shellcord/stargazers)
 [![CSS](https://img.shields.io/badge/built%20with-CSS-89b4fa?style=flat-square&logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
