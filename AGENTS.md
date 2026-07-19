@@ -1,6 +1,6 @@
-# system24
+# Shellcord
 
-A TUI-style CSS theme for Discord built on top of [midnight](https://github.com/refact0r/midnight-discord). It is not a standalone theme: `src/main.css` imports midnight's published build, then System24 adds its own defaults and overrides. The maintainer may be running it through desktop Vencord/BetterDiscord (`npm run dev` + `DEV_OUTPUT_PATH`) or testing in a browser tab (`npm run serve`). Most of the time you can just edit files; only spin up the browser flow when told.
+A TUI-style CSS theme for Discord built on top of [midnight](https://github.com/refact0r/midnight-discord). Shellcord began as a System24 fork. It is not a standalone theme: `src/main.css` imports midnight's published build, then Shellcord adds its own defaults and overrides. The maintainer may be running it through desktop Vencord/BetterDiscord (`npm run dev` + `DEV_OUTPUT_PATH`) or testing in a browser tab (`npm run serve`). Most of the time you can just edit files; only spin up the browser flow when told.
 
 ## Layout
 
@@ -11,12 +11,12 @@ A TUI-style CSS theme for Discord built on top of [midnight](https://github.com/
   - `panel-labels.css` — optional labels around major panels.
   - `spotify-bar.css` — optional text-style Vencord Spotify progress bar.
   - `unrounding.css` — square corners, avatars, and status indicators.
-- `theme/system24.theme.css` — main user-facing theme file and public variables.
+- `theme/shellcord.theme.css` — main user-facing theme file and public variables.
 - `theme/flavors/` — standalone palette variants that import the same System24 build.
-- `build/system24.css` — generated from `src/*.css` by the build tooling, committed to git, and imported by user theme files. **Don't hand-edit.**
+- `build/shellcord.css` — generated from `src/*.css` by the build tooling, committed to git, and imported by user theme files. **Don't hand-edit.**
 - `scripts/theme.config.js` — System24-specific paths, import, name, and explicit source order used by the shared dev tooling.
 - `scripts/build.js` — deterministic compiler (`npm run build`); `dev.js` and `serve.js` both use it.
-- `scripts/dev.js` — rebuilds `build/system24.css`, expands the build import into each `DEV_OUTPUT_PATH`, and watches `src/` plus `theme/system24.theme.css`.
+- `scripts/dev.js` — rebuilds `build/shellcord.css`, expands the build import into each `DEV_OUTPUT_PATH`, and watches `src/` plus `theme/shellcord.theme.css`.
 - `scripts/serve.js` + `scripts/inject.js` + `scripts/theme-dev.user.js` — browser dev flow (`npm run serve`).
 - `docs/BROWSER_DEV.md` — browser injection and verification flow.
 
@@ -28,7 +28,7 @@ A TUI-style CSS theme for Discord built on top of [midnight](https://github.com/
 
 ## Hard rules
 
-- Edit `src/*.css`, never `build/system24.css`. Run `npm run dev` to regenerate the committed build.
+- Edit `src/*.css`, never `build/shellcord.css`. Run `npm run dev` to regenerate the committed build.
 - When adding or removing a source file, update the ordered `sourceFiles` list in `scripts/theme.config.js`; builds fail on an unlisted or missing CSS file.
 - Public defaults are duplicated in `src/main.css` and `theme/system24.theme.css`; keep them in sync. When adding or renaming public variables, also update every affected standalone flavor while preserving flavor-specific values.
 - `npm run dev` requires `DEV_OUTPUT_PATH` in `.env` (comma-separated paths are supported). `npm run build` and `npm run serve` do not.

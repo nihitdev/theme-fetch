@@ -1,85 +1,35 @@
-# system24 servers
+# Shellcord
 
-An unofficial custom fork of refact0r/System24 for Discord. This fork keeps the original System24 structure and behavior where present, changes the server-list panel label from `nav` to `servers`, and includes a ready-to-use Catppuccin Mocha theme file.
-
-## Description
-
-Short description:
-
-```text
-A polished Catppuccin Mocha fork of System24 for Discord, with TUI-style panels and the server list labelled "servers".
-```
-
-Long description:
-
-```text
-system24 servers is an unofficial fork of refact0r/System24 using Catppuccin Mocha colors, DM Mono typography, rounded blurred panels, and a server-list panel label changed from "nav" to "servers". Built for Vencord and BetterDiscord.
-```
-
-## Screenshots
-
-Screenshots coming soon.
+Shellcord is a terminal-inspired Discord theme built for developers, with modular customization, Catppuccin colors, and a clean terminal aesthetic. It is based on [System24](https://github.com/refact0r/system24).
 
 ## Installation
 
 ### Vencord
 
-1. Open Vencord settings.
-2. Go to Themes.
-3. Add the raw theme URL:
+Add this raw theme URL in Vencord's theme settings:
 
 ```text
-https://raw.githubusercontent.com/nihitdev/theme-fetch/main/theme/system24-servers.theme.css
+https://raw.githubusercontent.com/nihitdev/shellcord/main/theme/shellcord.theme.css
 ```
 
 ### BetterDiscord
 
-1. Download or copy `theme/system24-servers.theme.css`.
-2. Place it in your BetterDiscord themes folder.
-3. Enable `system24 servers (catppuccin mocha)` in BetterDiscord themes.
+Download `theme/shellcord.theme.css`, place it in your BetterDiscord themes folder, and enable **Shellcord**.
 
-## Theme File
+## Development
 
-The ready-to-use theme file is:
-
-```text
-theme/system24-servers.theme.css
-```
-
-Before publishing, replace the hosted build import placeholder:
-
-```css
-@import url('https://raw.githubusercontent.com/nihitdev/theme-fetch/main/build/system24.css');
-```
-
-Use the raw.githubusercontent.com URL for this repository's built CSS. Do not use GitHub Pages for this fork unless you intentionally change the theme import yourself.
-
-## Build
-
-Install dependencies and build the generated CSS:
+Install dependencies and generate the committed build:
 
 ```sh
 npm install
 npm run build
 ```
 
-The source label rule lives in:
-
-```text
-src/panel-labels.css
-```
-
-The generated build output is:
-
-```text
-build/system24.css
-```
+Edit files in `src/`, not `build/shellcord.css`. The panel label customization lives in `src/panel-labels.css`.
 
 ## Credits
 
-Based on System24 by refact0r. This is an unofficial fork and is not affiliated with or endorsed by the original System24 project.
-
-Catppuccin Mocha colors and Catppuccin assets are credited to the Catppuccin project.
+Shellcord is based on System24 by refact0r and is not affiliated with or endorsed by the original project. Catppuccin Mocha colors and assets are credited to the Catppuccin project.
 
 ## License
 
