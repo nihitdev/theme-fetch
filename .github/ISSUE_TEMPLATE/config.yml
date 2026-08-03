@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Upstream midnight
+    url: https://github.com/refact0r/midnight-discord/issues
+    about: Report behavior that also occurs with midnight alone.

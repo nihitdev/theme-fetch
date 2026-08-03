@@ -14,6 +14,7 @@ coverage/
 .DS_Store
 Thumbs.db
 upstream-system24/
+release/
 .vscode/
 .idea/
 *.swp

@@ -117,7 +117,7 @@ body {
     --online: var(--green-2); /* change to #40a258 for default */
     --dnd: var(--red-2); /* change to #d83a41 for default */
     --idle: var(--yellow-2); /* change to #cc954c for default */
-    --streaming: var(--purple-2); /* change to ##9147ff for default */
+    --streaming: var(--purple-2); /* change to #9147ff for default */
     --offline: var(--text-4); /* change to #82838b for default offline color */
 
     /* border colors */
@@ -159,8 +159,8 @@ body {
 }
 
 body {
-    --custom-chatbar: separated !important; /* off: default chatbar, aligned: chatbar aligned with the user panel, separated: chatbar separated from chat */
-    --chatbar-height: 56px !important; /* height of the chatbar (52px by default, 47px recommended for aligned, 56px recommended for separated) */
+    --custom-chatbar: separated; /* off: default chatbar, aligned: chatbar aligned with the user panel, separated: chatbar separated from chat */
+    --chatbar-height: 56px; /* height of the chatbar (52px by default, 47px recommended for aligned, 56px recommended for separated) */
 }
 
 .bg__960e4 {
@@ -353,6 +353,7 @@ body {
         content: 'vc';
     }
 
+    /* Labels sit outside these panels, so Discord's clipping must be overridden. */
     .content_f75fb0 > .membersWrap_c8ffbb,
     .panels__5e434,
     .sidebar__5e434,
@@ -418,6 +419,7 @@ body {
         padding: 8px;
     }
 
+    /* Discord's message fade mask would clip the chat panel label. */
     .messagesWrapper__36d07 {
         mask: none !important;
     }
@@ -456,6 +458,7 @@ body {
     .vc-spotify-button-row {
         margin-top: 8px;
     }
+    /* Vencord sets the progress geometry with higher-priority component styles. */
     #app-mount #vc-spotify-progress-bar .bar_a562c8 {
         height: 22px !important;
         top: 0 !important;
@@ -544,6 +547,7 @@ body {
         right: -4px;
         border: 2px solid var(--background-base-lower);
     }
+    /* Status fills must win over Discord's status-specific background rules. */
     .wrapper__44b0c:has(rect[fill='#45a366'])::after,
     .container__1ce5d:has(.status_a423bd[style='background-color: rgb(69, 163, 102);'])::after {
         background: var(--online-2) !important;

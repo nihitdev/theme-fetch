@@ -1,0 +1,53 @@
+name: Visual or compatibility bug
+description: Report a broken or inconsistent Shellcord surface.
+title: "[Bug]: "
+labels: ["bug", "needs-reproduction"]
+body:
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client
+      options: [Vencord desktop, BetterDiscord desktop, Discord web, Other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Shellcord version
+      description: Release tag or commit hash.
+    validations:
+      required: true
+  - type: textarea
+    id: surface
+    attributes:
+      label: Surface and state
+      description: For example, member list with offline members visible.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: plugins
+    attributes:
+      label: Relevant plugins and custom CSS
+  - type: dropdown
+    id: midnight
+    attributes:
+      label: Does it happen with midnight alone?
+      options: [No, Yes, Not tested]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or recordings

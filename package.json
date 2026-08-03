@@ -4,6 +4,9 @@
 	"description": "A terminal-inspired Discord theme for developers.",
 	"scripts": {
 		"build": "node scripts/build.js",
+		"check": "node scripts/check.js",
+		"check:build": "node scripts/check.js --build-only",
+		"metrics": "node scripts/metrics.js",
 		"dev": "node scripts/dev.js",
 		"serve": "node scripts/serve.js"
 	},

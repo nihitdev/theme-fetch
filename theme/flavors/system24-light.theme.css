@@ -120,7 +120,7 @@ body {
     --online: var(--green-3); /* change to #40a258 for default */
     --dnd: var(--red-3); /* change to #d83a41 for default */
     --idle: var(--yellow-3); /* change to #cc954c for default */
-    --streaming: var(--purple-3); /* change to ##9147ff for default */
+    --streaming: var(--purple-3); /* change to #9147ff for default */
     --offline: var(--text-5); /* change to #82838b for default offline color */
 
     /* border colors */
